@@ -1,0 +1,27 @@
+item:
+  name: "特殊な金リンゴ"
+  lore:
+    - "食べると金ハート8個を付与する"
+
+effect:
+  absorption-hearts: 8
+  duration-seconds: 120
+
+command:
+  max-amount: 64
+
+permissions:
+  give: "egapple.give"
+  reload: "egapple.reload"
+
+messages:
+  usage: "使い方: /egapple <プレイヤー名> <個数>"
+  invalid-amount: "個数は1〜64で指定してください。"
+  player-not-found: "指定したプレイヤーが見つかりません。"
+  no-permission: "このコマンドを使用する権限がありません。"
+  give-sender: "%player%に特殊な金リンゴを%amount%個配布しました。"
+  give-receiver: "特殊な金リンゴを%amount%個受け取りました。"
+  reload: "SpecialGoldenApple の設定を再読み込みしました。"
+
+actionbar:
+  eat: "金ハート +8"

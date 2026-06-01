@@ -1,0 +1,17 @@
+name: SpecialGoldenApple
+main: com.example.specialgoldenapple.SpecialGoldenApple
+version: 1.0.0
+api-version: 1.21
+description: SpecialGoldenApple - 専用の特殊なエンチャント金リンゴを追加します
+commands:
+  egapple:
+    description: 特殊な金リンゴを配布 / 設定リロード
+    usage: /egapple <player> <amount> | /egapple reload
+    permission: egapple.give
+permissions:
+  egapple.give:
+    description: 特殊な金リンゴを配布する権限
+    default: op
+  egapple.reload:
+    description: 設定をリロードする権限
+    default: op
